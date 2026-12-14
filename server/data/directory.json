@@ -6,7 +6,8 @@
       "description": "Tools for tracking usernames across social platforms.",
       "tools": [
         {"name": "Sherlock", "url": "https://github.com/sherlock-project/sherlock", "description": "Hunt down social media accounts by username."},
-        {"name": "WhatsMyName", "url": "https://whatsmyname.app/", "description": "Search for usernames on many websites."}
+        {"name": "WhatsMyName", "url": "https://whatsmyname.app/", "description": "Search for usernames on many websites."},
+        {"name": "UserSearch", "url": "https://usersearch.com/", "description": "Research usernames, email addresses and phone numbers across public sources and integrated premium data in one platform. Some username searches work without an account; full access requires an account and premium data is paid. Treat account matches as leads to corroborate."}
       ]
     },
     {
